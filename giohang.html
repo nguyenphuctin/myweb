@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Giỏ hàng - THE MAN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style-cart.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p>🚚 MIỄN PHÍ GIAO HÀNG cho đơn từ 499.000đ</p>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-wrapper">
+            <div class="logo">
+                <h1>THE MAN</h1>
+                <span>EST. 2020</span>
+            </div>
+            <nav class="nav-links">
+                <a href="#">TRANG CHỦ</a>
+                <a href="#">ÁO</a>
+                <a href="#">QUẦN</a>
+                <a href="#">OUTERWEAR</a>
+                <a href="#">PHỤ KIỆN</a>
+                <a href="#">SALE</a>
+                <a href="#">LOOKBOOK</a>
+                <a href="#">TIN TỨC</a>
+            </nav>
+            <div class="header-actions">
+                <a href="#" class="action-btn"><i class="fa-regular fa-user"></i> Đăng nhập</a>
+                <a href="#" class="action-btn cart-btn active">
+                    <i class="fa-solid fa-bag-shopping"></i> Giỏ hàng
+                    <span class="cart-count">1</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <main class="container cart-container">
+        <div class="cart-items-list">
+            <h2>GIỎ HÀNG CỦA BẠN (1)</h2>
+            
+            <div class="cart-item">
+                <div class="item-img">
+                    <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&q=80&w=150" alt="Sản phẩm">
+                </div>
+                <div class="item-details">
+                    <div class="item-header">
+                        <h3>Áo polo basic</h3>
+                        <button class="btn-remove-item"><i class="fa-regular fa-trash-can"></i></button>
+                    </div>
+                    <p class="item-meta">Màu: Đen / Size: M</p>
+                    <div class="item-price-qty">
+                        <div class="quantity-selector">
+                            <button>-</button>
+                            <input type="text" value="1" readonly>
+                            <button>+</button>
+                        </div>
+                        <span class="item-total-price">350.000đ</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+
+        <div class="cart-summary-box">
+            <h3>TÓM TẮT ĐƠN HÀNG</h3>
+            <div class="summary-line">
+                <span>Tạm tính</span>
+                <strong>350.000đ</strong>
+            </div>
+            <div class="summary-line">
+                <span>Phí vận chuyển</span>
+                <span class="shipping-fee">Tính khi thanh toán</span>
+            </div>
+            <div class="summary-total">
+                <span>Tổng tiền toán</span>
+                <span class="total-price-final">350.000đ</span>
+            </div>
+            <button class="btn-checkout">TIẾN HÀNH THANH TOÁN</button>
+            <a href="#" class="continue-shopping"><i class="fa-solid fa-arrow-left"></i> Tiếp tục mua sắm</a>
+        </div>
+    </main>
+
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; 2024 THE MAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

@@ -1,0 +1,257 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Khuyến Mãi Khủng - THE MAN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p>🚚 MIỄN PHÍ GIAO HÀNG cho đơn từ 499.000đ</p>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-wrapper">
+            <div class="logo">
+                <h1>THE MAN</h1>
+                <span>EST. 2020</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">TRANG CHỦ</a>
+                <a href="sanpham.html">ÁO</a>
+                <a href="sanpham.html">QUẦN</a>
+                <a href="sanpham.html">OUTERWEAR</a>
+                <a href="phukien.html">PHỤ KIỆN</a>
+                <a href="#" class="active">SALE</a>
+                <a href="#">LOOKBOOK</a>
+                <a href="#">TIN TỨC</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <a href="#" class="action-btn"><i class="fa-regular fa-user"></i> Đăng nhập</a>
+                <a href="#" class="action-btn cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i> Giỏ hàng
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="sale-banner">
+        <div class="container sale-banner-content">
+            <span class="sale-tag-top">SEASON END SALE</span>
+            <h2>UP TO 50% OFF</h2>
+            <p>F5 phong cách lịch lãm với ưu đãi lớn nhất trong năm. Số lượng sản phẩm có hạn!</p>
+        </div>
+    </section>
+
+    <div class="container utility-bar">
+        <div class="breadcrumb">
+            <a href="#">Trang chủ</a> / <span>Sale</span>
+        </div>
+        <div class="sort-wrapper">
+            <label for="sort">Sắp xếp:</label>
+            <select id="sort">
+                <option>Mức giảm giá: Cao đến Thấp</option>
+                <option>Giá: Thấp đến Cao</option>
+                <option>Giá: Cao đến Thấp</option>
+                <option>Sản phẩm mới nhất</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="container main-shop-layout">
+        
+        <aside class="filter-sidebar">
+            <div class="filter-group">
+                <h4>MỨC GIẢM GIÁ</h4>
+                <ul>
+                    <li><label><input type="checkbox" checked> Tất cả sản phẩm Sale</label></li>
+                    <li><label><input type="checkbox"> Giảm 50%</label></li>
+                    <li><label><input type="checkbox"> Giảm 30% - 40%</label></li>
+                    <li><label><input type="checkbox"> Giảm dưới 30%</label></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h4>NHÓM SẢN PHẨM</h4>
+                <ul>
+                    <li><label><input type="checkbox"> Áo Polo / Áo thun</label></li>
+                    <li><label><input type="checkbox"> Áo Sơ Mi</label></li>
+                    <li><label><input type="checkbox"> Quần Tây / Quần Jean</label></li>
+                    <li><label><input type="checkbox"> Áo khoác / Outerwear</label></li>
+                    <li><label><input type="checkbox"> Phụ kiện nam</label></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h4>SIZE KHUYẾN MÃI</h4>
+                <div class="size-filter-grid">
+                    <button class="size-box-filter">S</button>
+                    <button class="size-box-filter">M</button>
+                    <button class="size-box-filter">L</button>
+                    <button class="size-box-filter">XL</button>
+                </div>
+            </div>
+        </aside>
+
+        <main class="products-container">
+            <div class="products-grid">
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="badge-sale">-50%</span>
+                        <img src="https://images.unsplash.com/photo-1503342217505-b0a15ec3261c?auto=format&fit=crop&q=80&w=400" alt="Áo Polo">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Áo polo basic sọc ngang</h4>
+                        <div class="price-box">
+                            <span class="product-price sale-price">175.000đ</span>
+                            <span class="old-price">350.000đ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="badge-sale">-30%</span>
+                        <img src="https://images.unsplash.com/photo-1603252109303-2751441dd157?auto=format&fit=crop&q=80&w=400" alt="Áo Sơ Mi">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Áo sơ mi regular tay dài Oxford</h4>
+                        <div class="price-box">
+                            <span class="product-price sale-price">315.000đ</span>
+                            <span class="old-price">450.000đ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="badge-sale">-40%</span>
+                        <img src="https://images.unsplash.com/photo-1624378439575-d8705ad7ae80?auto=format&fit=crop&q=80&w=400" alt="Quần Tây">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Quần tây ống suông Hàn Quốc</h4>
+                        <div class="price-box">
+                            <span class="product-price sale-price">330.000đ</span>
+                            <span class="old-price">550.000đ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="badge-sale">-50%</span>
+                        <img src="https://images.unsplash.com/photo-1551028719-00167b16eac5?auto=format&fit=crop&q=80&w=400" alt="Áo Khoác Bomber">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Áo khoác bomber trần bông</h4>
+                        <div class="price-box">
+                            <span class="product-price sale-price">325.000đ</span>
+                            <span class="old-price">650.000đ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="badge-sale">-20%</span>
+                        <img src="https://images.unsplash.com/photo-1521572267360-ee0c2909d518?auto=format&fit=crop&q=80&w=400" alt="Áo Thun">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Áo thun oversize 100% Cotton</h4>
+                        <div class="price-box">
+                            <span class="product-price sale-price">232.000đ</span>
+                            <span class="old-price">290.000đ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <span class="badge-sale">-50%</span>
+                        <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&q=80&w=400" alt="Ví Da">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Ví đứng da saffiano tối giản</h4>
+                        <div class="price-box">
+                            <span class="product-price sale-price">195.000đ</span>
+                            <span class="old-price">390.000đ</span>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-node active">1</a>
+                <a href="#" class="page-node">2</a>
+                <a href="#" class="page-node"><i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-info">
+                <h3>THE MAN</h3>
+                <span class="est">EST. 2020</span>
+                <p class="footer-desc">Thương hiệu thời trang nam đơn giản, hiện đại và bền vững.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>VỀ CHÚNG TÔI</h4>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">Tuyển dụng</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>CHÍNH SÁCH</h4>
+                <ul>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Chính sách đổi trả</a></li>
+                    <li><a href="#">Chính sách giao hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HỖ TRỢ</h4>
+                <ul>
+                    <li><a href="#">Hướng dẫn mua hàng</a></li>
+                    <li><a href="#">Câu hỏi thường gặp</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h4>THÔNG TIN LIÊN HỆ</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Nguyễn Trãi, Q.1, TP. HCM</p>
+                <p><i class="fa-regular fa-envelope"></i> support@theman.vn</p>
+                <p><i class="fa-solid fa-phone"></i> 1900 1234</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 THE MAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>

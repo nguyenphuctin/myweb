@@ -1,0 +1,232 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Phụ Kiện Nam - THE MAN</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="top-bar">
+        <p>🚚 MIỄN PHÍ GIAO HÀNG cho đơn từ 499.000đ</p>
+    </div>
+
+    <header class="main-header">
+        <div class="container header-wrapper">
+            <div class="logo">
+                <h1>THE MAN</h1>
+                <span>EST. 2020</span>
+            </div>
+            <nav class="nav-links">
+                <a href="index.html">TRANG CHỦ</a>
+                <a href="sanpham.html">ÁO</a>
+                <a href="sanpham.html">QUẦN</a>
+                <a href="#">OUTERWEAR</a>
+                <a href="#" class="active">PHỤ KIỆN</a>
+                <a href="sale.html">SALE</a>
+                <a href="#">LOOKBOOK</a>
+                <a href="#">TIN TỨC</a>
+            </nav>
+            <div class="header-actions">
+                <div class="search-box">
+                    <input type="text" placeholder="Tìm kiếm sản phẩm...">
+                    <i class="fa-solid fa-magnifying-glass"></i>
+                </div>
+                <a href="#" class="action-btn"><i class="fa-regular fa-user"></i> Đăng nhập</a>
+                <a href="#" class="action-btn cart-btn">
+                    <i class="fa-solid fa-bag-shopping"></i> Giỏ hàng
+                    <span class="cart-count">0</span>
+                </a>
+            </div>
+        </div>
+    </header>
+
+    <section class="category-banner">
+        <div class="container banner-text">
+            <h2>MEN'S ACCESSORIES</h2>
+            <p>Hoàn thiện phong cách quý ông với những điểm nhấn tinh tế</p>
+        </div>
+    </section>
+
+    <div class="container utility-bar">
+        <div class="breadcrumb">
+            <a href="#">Trang chủ</a> / <span>Phụ kiện</span>
+        </div>
+        <div class="sort-wrapper">
+            <label for="sort">Sắp xếp:</label>
+            <select id="sort">
+                <option>Mới nhất</option>
+                <option>Giá: Thấp đến Cao</option>
+                <option>Giá: Cao đến Thấp</option>
+                <option>Bán chạy nhất</option>
+            </select>
+        </div>
+    </div>
+
+    <div class="container main-shop-layout">
+        
+        <aside class="filter-sidebar">
+            <div class="filter-group">
+                <h4>DANH MỤC</h4>
+                <ul>
+                    <li><label><input type="checkbox" checked> Tất cả phụ kiện</label></li>
+                    <li><label><input type="checkbox"> Thắt lưng da</label></li>
+                    <li><label><input type="checkbox"> Ví &amp; Card Holder</label></li>
+                    <li><label><input type="checkbox"> Kính mát thời trang</label></li>
+                    <li><label><input type="checkbox"> Nón / Mũ</label></li>
+                    <li><label><input type="checkbox"> Tất / Vớ</label></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h4>KHOẢNG GIÁ</h4>
+                <ul>
+                    <li><label><input type="radio" name="price-filter"> Dưới 200.000đ</label></li>
+                    <li><label><input type="radio" name="price-filter"> 200.000đ - 500.000đ</label></li>
+                    <li><label><input type="radio" name="price-filter"> Trên 500.000đ</label></li>
+                </ul>
+            </div>
+
+            <div class="filter-group">
+                <h4>MÀU SẮC</h4>
+                <div class="color-filter-grid">
+                    <span class="color-dot-filter" style="background-color: #000;" title="Đen"></span>
+                    <span class="color-dot-filter" style="background-color: #8B4513;" title="Nâu dẻ"></span>
+                    <span class="color-dot-filter" style="background-color: #708090;" title="Xám"></span>
+                    <span class="color-dot-filter" style="background-color: #fff; border: 1px solid #ddd;" title="Trắng"></span>
+                </div>
+            </div>
+        </aside>
+
+        <main class="products-container">
+            <div class="products-grid">
+                
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1624222247344-550fb805296f?auto=format&fit=crop&q=80&w=400" alt="Thắt lưng da">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Thắt lưng da bò công sở</h4>
+                        <p class="product-price">450.000đ</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1627123424574-724758594e93?auto=format&fit=crop&q=80&w=400" alt="Ví da">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Ví đứng da saffiano cao cấp</h4>
+                        <p class="product-price">390.000đ</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1511499767150-a48a237f0083?auto=format&fit=crop&q=80&w=400" alt="Kính mát">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Kính mát Phi công classic</h4>
+                        <p class="product-price">550.000đ</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1588850561407-ed78c282e89b?auto=format&fit=crop&q=80&w=400" alt="Nón lưỡi trai">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Nón lưỡi trai Kaki tối giản</h4>
+                        <p class="product-price">180.000đ</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1539185441755-769473a23570?auto=format&fit=crop&q=80&w=400" alt="Ví đựng card">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Ví kẹp thẻ Mini Card Holder</h4>
+                        <p class="product-price">220.000đ</p>
+                    </div>
+                </div>
+
+                <div class="product-card">
+                    <div class="product-img">
+                        <img src="https://images.unsplash.com/photo-1524805444758-089113d48a6d?auto=format&fit=crop&q=80&w=400" alt="Đồng hồ nam">
+                        <button class="wishlist-btn"><i class="fa-regular fa-heart"></i></button>
+                    </div>
+                    <div class="product-info">
+                        <h4 class="product-title">Đồng hồ dây da Minimalist</h4>
+                        <p class="product-price">1.250.000đ</p>
+                    </div>
+                </div>
+
+            </div>
+
+            <div class="pagination">
+                <a href="#" class="page-node active">1</a>
+                <a href="#" class="page-node">2</a>
+                <a href="#" class="page-node"><i class="fa-solid fa-chevron-right"></i></a>
+            </div>
+        </main>
+    </div>
+
+    <footer class="main-footer">
+        <div class="container footer-grid">
+            <div class="footer-col brand-info">
+                <h3>THE MAN</h3>
+                <span class="est">EST. 2020</span>
+                <p class="footer-desc">Thương hiệu thời trang nam đơn giản, hiện đại và bền vững.</p>
+                <div class="social-icons">
+                    <a href="#"><i class="fa-brands fa-facebook-f"></i></a>
+                    <a href="#"><i class="fa-brands fa-instagram"></i></a>
+                    <a href="#"><i class="fa-brands fa-tiktok"></i></a>
+                    <a href="#"><i class="fa-brands fa-youtube"></i></a>
+                </div>
+            </div>
+            <div class="footer-col">
+                <h4>VỀ CHÚNG TÔI</h4>
+                <ul>
+                    <li><a href="#">Giới thiệu</a></li>
+                    <li><a href="#">Tuyển dụng</a></li>
+                    <li><a href="#">Tin tức</a></li>
+                    <li><a href="#">Liên hệ</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>CHÍNH SÁCH</h4>
+                <ul>
+                    <li><a href="#">Chính sách bảo mật</a></li>
+                    <li><a href="#">Chính sách đổi trả</a></li>
+                    <li><a href="#">Chính sách giao hàng</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>HỖ TRỢ</h4>
+                <ul>
+                    <li><a href="#">Hướng dẫn mua hàng</a></li>
+                    <li><a href="#">Câu hỏi thường gặp</a></li>
+                </ul>
+            </div>
+            <div class="footer-col contact-info">
+                <h4>THÔNG TIN LIÊN HỆ</h4>
+                <p><i class="fa-solid fa-location-dot"></i> 123 Nguyễn Trãi, Q.1, TP. HCM</p>
+                <p><i class="fa-regular fa-envelope"></i> support@theman.vn</p>
+                <p><i class="fa-solid fa-phone"></i> 1900 1234</p>
+            </div>
+        </div>
+        <div class="footer-bottom">
+            <p>&copy; 2024 THE MAN. All rights reserved.</p>
+        </div>
+    </footer>
+
+</body>
+</html>
